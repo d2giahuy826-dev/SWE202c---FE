@@ -1,0 +1,11 @@
+Created At: 2026-12-04T02:31:41+07:00
+Completed At: 2026-12-04T02:31:45+07:00
+Command exited with code 0.
+
+Command output:
+
+Name    Source                         
+----    ------                         
+npx.ps1 C:\Program Files\nodejs\npx.ps1
+
+
